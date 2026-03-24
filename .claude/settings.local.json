@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(idf.py build:*)",
+      "Bash(cmd //c \"idf.py build\")",
+      "Bash(ls:*)",
+      "Bash(source:*)",
+      "Bash(python:*)",
+      "Bash(cmd /c \"C:\\\\Espressif\\\\frameworks\\\\esp-idf-v5.3.1\\\\export.bat >nul 2>&1 && idf.py build 2>&1\")",
+      "Bash(\"C:\\\\Espressif\\\\python_env\\\\idf5.3_py3.11_env\\\\Scripts\\\\python.exe\" -m idf_build_apps --project-dir .)",
+      "Bash(/c/Espressif/frameworks/esp-idf-v5.3.1/tools/idf.py build:*)",
+      "Bash(/c/Espressif/python_env/idf5.3_py3.11_env/Scripts/python.exe /c/Espressif/frameworks/esp-idf-v5.3.2/tools/idf.py build:*)",
+      "Bash(cmd.exe /c \"cd /d C:\\\\Users\\\\Administrator\\\\esp\\\\project\\\\hello_world\\\\08_lvgl_Porting && C:\\\\Espressif\\\\frameworks\\\\esp-idf-v5.3.2\\\\export.bat >nul 2>&1 && idf.py build\")"
+    ]
+  }
+}

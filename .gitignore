@@ -1,0 +1,19 @@
+# ESP-IDF build outputs
+build/
+
+# ESP-IDF local generated config
+sdkconfig
+sdkconfig.old
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
